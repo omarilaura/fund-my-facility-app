@@ -1,0 +1,41 @@
+# Environment variables and secrets (anywhere in the repo)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / Django (afyamtaa-backend)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+db.sqlite3
+db.sqlite3-journal
+/media/
+/staticfiles/
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / React + Vite (afyamtaa-frontend)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.vite/
+*.log*
+
+# Editor and OS files
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
