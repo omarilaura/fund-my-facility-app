@@ -69,7 +69,7 @@ export default function Footer() {
               <div className="flex items-center gap-2">
                 <Mail size={14} className="text-[#176B50] shrink-0" />
                 <a
-                  href="mailto:support@afyamtaa.co.ke"
+                  href="mailto:support@fundmyfacility.co.ke"
                   className="hover:text-[#176B50] transition-colors"
                 >
                   support@fundmyfacility.co.ke

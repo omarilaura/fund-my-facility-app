@@ -8,7 +8,7 @@ const api = axios.create({
 });
 
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem('afyamtaa_access');
+  const token = localStorage.getItem('fundmyfacility_access');
   if (token) {
     config.headers.Authorization = `Bearer ${token}`;
   }

@@ -127,4 +127,4 @@ class Command(BaseCommand):
                         status=ResourceNeed.ApprovalStatus.APPROVED,
                     )
 
-        self.stdout.write(self.style.SUCCESS("AfyaMtaa seed data completed successfully!"))
+        self.stdout.write(self.style.SUCCESS("fundmyfacility seed data completed successfully!"))

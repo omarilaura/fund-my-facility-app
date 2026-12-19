@@ -5,7 +5,7 @@
 *.pem
 *.key
 
-# Python / Django (afyamtaa-backend)
+# Python / Django (fundmyfacility-backend)
 __pycache__/
 *.py[cod]
 *$py.class
@@ -22,7 +22,7 @@ db.sqlite3-journal
 .ruff_cache/
 .mypy_cache/
 
-# Node / React + Vite (afyamtaa-frontend)
+# Node / React + Vite (fundmyfacility-frontend)
 node_modules/
 dist/
 dist-ssr/

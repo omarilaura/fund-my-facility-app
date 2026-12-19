@@ -62,7 +62,7 @@ class Facility(models.Model):
 
 
 class DepartmentTemplate(models.Model):
-    """Master list of the 14 clinical departments across AfyaMtaa."""
+    """Master list of the 14 clinical departments across fundmyfacility."""
     name = models.CharField(max_length=120, unique=True)
     slug = models.SlugField(unique=True)
     icon_name = models.CharField(max_length=50, blank=True)

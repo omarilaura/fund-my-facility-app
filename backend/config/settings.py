@@ -97,7 +97,7 @@ REST_FRAMEWORK = {
 }
 
 SPECTACULAR_SETTINGS = {
-    "TITLE": "AfyaMtaa API",
+    "TITLE": "FundMyFacility API",
     "DESCRIPTION": "Community-Driven Healthcare Facility Improvement Platform for Kenya",
     "VERSION": "1.0.0",
 }

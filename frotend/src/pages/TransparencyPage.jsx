@@ -321,7 +321,7 @@ export default function TransparencyPage() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', 'AfyaMtaa_Transparency_Ledger.csv');
+    link.setAttribute('download', 'fundmyfacility_Transparency_Ledger.csv');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
